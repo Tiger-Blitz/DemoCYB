@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Brick Breaker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>🧱 Cyber Casse-Briques</h1>
+    <p class="subtitle">Flèches ou A/D pour bouger • Espace pour lancer</p>
+
+    <section class="hud">
+      <div>Score: <span id="score">0</span></div>
+      <div>Vies: <span id="lives">3</span></div>
+      <button id="restart">Recommencer</button>
+    </section>
+
+    <canvas id="game" width="900" height="550" aria-label="Jeu casse-briques"></canvas>
+    <p id="message" class="message">Appuie sur Espace pour commencer</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
